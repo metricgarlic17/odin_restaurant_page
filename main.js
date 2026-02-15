@@ -15,29 +15,7 @@
   \***********************/
 () {
 
-eval("{\n\n//# sourceURL=webpack://restaurant_page/./src/style.css?\n}");
-
-/***/ },
-
-/***/ "./src/contact.js"
-/*!************************!*\
-  !*** ./src/contact.js ***!
-  \************************/
-(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\nfunction loadContent() {\n  const content = document.getElementById(\"content\");\n\n  const heading = document.createElement(\"h1\");\n  heading.textContent = \"Contact Us\";\n\n  const phone = document.createElement(\"p\");\n  phone.textContent = \"Phone : 123-456-7890\";\n\n  content.appendChild(heading);\n  content.appendChild(phone);\n}\n\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (loadContent);\n\n\n//# sourceURL=webpack://restaurant_page/./src/contact.js?\n}");
-
-/***/ },
-
-/***/ "./src/home.js"
-/*!*********************!*\
-  !*** ./src/home.js ***!
-  \*********************/
-(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\nfunction loadHome() {\n  const content = document.getElementById(\"content\");\n\n  const heading = document.createElement(\"h1\");\n  heading.textContent = \"Welcome to Garlic Palace\";\n\n  const paragraph = document.createElement(\"p\");\n  paragraph.textContent = \"The best food in town\";\n\n  content.appendChild(heading);\n  content.appendChild(paragraph);\n}\n\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (loadHome);\n\n\n//# sourceURL=webpack://restaurant_page/./src/home.js?\n}");
+eval("{throw new Error(\"Module parse failed: Unexpected token (2:0)\\nYou may need an appropriate loader to handle this file type, currently no loaders are configured to process this file. See https://webpack.js.org/concepts#loaders\\n| /* ---- Base / Reset ---- */\\n> *,\\n| *::before,\\n| *::after {\");\n\n//# sourceURL=webpack://restaurant_page/./src/style.css?\n}");
 
 /***/ },
 
@@ -48,18 +26,7 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpa
 (__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _home_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./home.js */ \"./src/home.js\");\n/* harmony import */ var _menu_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./menu.js */ \"./src/menu.js\");\n/* harmony import */ var _contact_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./contact.js */ \"./src/contact.js\");\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\n\n\n\n\n\nconst content = document.getElementById(\"content\");\n\nfunction clearContent() {\n  content.innerHTML = \"\";\n}\n\ndocument.getElementById(\"homeBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  (0,_home_js__WEBPACK_IMPORTED_MODULE_0__[\"default\"])();\n});\n\ndocument.getElementById(\"menuBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  (0,_menu_js__WEBPACK_IMPORTED_MODULE_1__[\"default\"])();\n});\n\ndocument.getElementById(\"contactBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  (0,_contact_js__WEBPACK_IMPORTED_MODULE_2__[\"default\"])();\n});\n\n(0,_home_js__WEBPACK_IMPORTED_MODULE_0__[\"default\"])(); // default page loading\n\n\n//# sourceURL=webpack://restaurant_page/./src/index.js?\n}");
-
-/***/ },
-
-/***/ "./src/menu.js"
-/*!*********************!*\
-  !*** ./src/menu.js ***!
-  \*********************/
-(__unused_webpack___webpack_module__, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\nfunction loadMenu() {\n  const content = document.getElementById(\"content\");\n\n  const heading = document.createElement(\"h1\");\n  heading.textContent = \"Menu\";\n\n  const item = document.createElement(\"p\");\n  item.textContent = \"Garlic Parsta - $10\";\n\n  content.appendChild(heading);\n  content.appendChild(item);\n}\n\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (loadMenu);\n\n\n//# sourceURL=webpack://restaurant_page/./src/menu.js?\n}");
+eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./style.css */ \"./src/style.css\");\nObject(function webpackMissingModule() { var e = new Error(\"Cannot find module './home'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }());\nObject(function webpackMissingModule() { var e = new Error(\"Cannot find module './menu'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }());\nObject(function webpackMissingModule() { var e = new Error(\"Cannot find module './contact'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }());\n\n\n\n\n\nconst content = document.getElementById(\"content\");\n\nfunction clearContent() {\n  content.innerHTML = \"\";\n}\n\nfunction setActive(buttonId) {\n  const buttons = document.querySelectorAll(\"nav button\");\n  buttons.forEach((btn) => btn.classList.remove(\"active\"));\n  document.getElementById(buttonId).classList.add(\"active\");\n}\n\ndocument.getElementById(\"homeBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  setActive(\"homeBtn\");\n  Object(function webpackMissingModule() { var e = new Error(\"Cannot find module './home'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }())();\n});\n\ndocument.getElementById(\"menuBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  setActive(\"menuBtn\");\n  Object(function webpackMissingModule() { var e = new Error(\"Cannot find module './menu'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }())();\n});\n\ndocument.getElementById(\"contactBtn\").addEventListener(\"click\", () => {\n  clearContent();\n  setActive(\"contactBtn\");\n  Object(function webpackMissingModule() { var e = new Error(\"Cannot find module './contact'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }())();\n});\n\n// default load\nsetActive(\"homeBtn\");\nObject(function webpackMissingModule() { var e = new Error(\"Cannot find module './home'\"); e.code = 'MODULE_NOT_FOUND'; throw e; }())();\n\n\n//# sourceURL=webpack://restaurant_page/./src/index.js?\n}");
 
 /***/ }
 
@@ -96,23 +63,6 @@ eval("{__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpa
 /******/ 	}
 /******/ 	
 /************************************************************************/
-/******/ 	/* webpack/runtime/define property getters */
-/******/ 	(() => {
-/******/ 		// define getter functions for harmony exports
-/******/ 		__webpack_require__.d = (exports, definition) => {
-/******/ 			for(var key in definition) {
-/******/ 				if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
-/******/ 					Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
-/******/ 				}
-/******/ 			}
-/******/ 		};
-/******/ 	})();
-/******/ 	
-/******/ 	/* webpack/runtime/hasOwnProperty shorthand */
-/******/ 	(() => {
-/******/ 		__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop))
-/******/ 	})();
-/******/ 	
 /******/ 	/* webpack/runtime/make namespace object */
 /******/ 	(() => {
 /******/ 		// define __esModule on exports
