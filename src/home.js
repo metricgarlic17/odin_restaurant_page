@@ -7,18 +7,19 @@ export default function loadHome() {
   const hero = document.createElement("section");
   hero.className = "card hero";
   hero.innerHTML = `
-    <div class="kicker">Seasonal kitchen</div>
-    <h1 class="hero__title">Dinner that feels calm — and tastes loud.</h1>
-    <p>
-      Garlic Palace is a small, modern restaurant focused on fresh ingredients,
-      simple plates, and warm service. No clutter. Just good food.
-    </p>
-    <div class="pills">
-      <div class="pill">Walk-ins welcome</div>
-      <div class="pill">House-made pasta</div>
-      <div class="pill">Local vegetables</div>
-      <div class="pill">Soft jazz energy</div>
+    <div class="hero-content">
+          <div class="kicker">Seasonal kitchen</div>
+      <h1 class="hero__title">Dinner that feels calm & tastes loud.</h1>
+      <p>
+        Garlic Palace is a small, modern restaurant focused on fresh ingredients,
+        simple plates, and warm service. No clutter. Just good food.
+      </p>
     </div>
+    <img 
+      src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+      alt="Restaurant food"
+      class="hero-image"
+    />
   `;
 
   const split = document.createElement("div");

@@ -176,10 +176,21 @@ p {
 
 .hero {
   position: relative;
-  min-height: 260px;
+
   display: grid;
   align-content: end;
   padding: 18px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.hero-content {
+  width: 50%;
+}
+
+.hero-content > h1 {
+  margin-bottom: 20px;
 }
 
 .hero::before {
@@ -277,4 +288,9 @@ a {
 }
 a:hover {
   text-decoration: underline;
+}
+
+.hero-image {
+  width: 50%;
+  border-radius: 14px;
 }
